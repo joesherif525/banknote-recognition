@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banknote-recognition"
+version = "0.1.0"
+description = "Handcrafted image features and classical ML for banknote recognition"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "opencv-python>=4.8,<5",
+  "scikit-image>=0.22,<1",
+  "scikit-learn>=1.3,<2",
+  "joblib>=1.3,<2",
+  "matplotlib>=3.7,<4",
+  "Pillow>=10",
+  "PySide6>=6.6,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4,<9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
